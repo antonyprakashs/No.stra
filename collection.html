@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections - Nostra</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- OFFER -->
+    <div class="offer-bar">
+        <p>✦ SIGN UP & GET 20% OFF YOUR FIRST ORDER -- LIMITED TIME OFFER ✦</p>
+    </div>
+
+    <!-- NAV BAR PC-->
+    <div class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="nav-logo">N<span>o</span>stra</a>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="collection.html" class="active">COLLECTION</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Search & Filter Section -->
+    <section class="filter-section">
+        <div class="search-bar">
+            <div class="search-input-wrap">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.35-4.35" />
+                </svg>
+                <input type="text" id="searchInput" placeholder="Search products...">
+                <button class="search-clear" id="searchClear" title="Clear">&#10005;</button>
+            </div>
+            <p class="search-result-count" id="resultCount">Showing <strong>40</strong> products</p>
+        </div>
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="hoodie">Hoodies</button>
+            <button class="filter-btn" data-filter="jacket">Jackets</button>
+            <button class="filter-btn" data-filter="shirt">Shirts</button>
+            <button class="filter-btn" data-filter="pants">Pants</button>
+            <button class="filter-btn" data-filter="footwear">Footwear</button>
+            <button class="filter-btn" data-filter="perfume">Perfume</button>
+            <button class="filter-btn" data-filter="tshirt">T-Shirt</button>
+            <button class="filter-btn" data-filter="shorts">Shorts</button>
+        </div>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="arrival">
+        <div class="container-head">
+            <div class="container-fresh">OUR PRODUCTS</div>
+            <div class="container-new">Collections</div>
+        </div>
+
+        <div class="container-img" id="productGrid">
+
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/h-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Hoodie</div>
+                    <div class="product-name">Essential Black Hooded Windbreaker</div>
+                    <div class="product-price">₹1,499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/h-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Hoodie</div>
+                    <div class="product-name">Classic Black Nylon Bomber</div>
+                    <div class="product-price">₹1,299</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/h-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Hoodie</div>
+                    <div class="product-name">Minimalist Black Track Jacket</div>
+                    <div class="product-price">₹1,799</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/h-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Hoodie</div>
+                    <div class="product-name">Olive Ribbed Knit Zip Cardigan</div>
+                    <div class="product-price">₹1,599</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/h-5.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Hoodie</div>
+                    <div class="product-name">Heather Grey Relaxed Zip-Up Hoodie</div>
+                    <div class="product-price">₹1,899</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/j-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Jacket</div>
+                    <div class="product-name">Technical Padded Vest with Contrast Details</div>
+                    <div class="product-price">₹2,299</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/j-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Jacket</div>
+                    <div class="product-name">Olive Four-Pocket Utility Field Jacket</div>
+                    <div class="product-price">₹2,199</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/j-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Jacket</div>
+                    <div class="product-name">Navy Blue Collared Harrington Jacket</div>
+                    <div class="product-price">₹2,399</div>
+                </div>
+            </div>
+
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/j-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Jacket</div>
+                    <div class="product-name">Lightweight Taupe Bomber Jacket</div>
+                    <div class="product-price">₹2,499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/j-5.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Jacket</div>
+                    <div class="product-name">Dark Brown Faux-Leather Aviator Jacket</div>
+                    <div class="product-price">₹2,899</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/p-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Pants</div>
+                    <div class="product-name">Relaxed Fit Drawstring Trousers - Cream</div>
+                    <div class="product-price">₹4,999</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/p-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Pants</div>
+                    <div class="product-name">Pleated Wide-Leg Chinos - Black</div>
+                    <div class="product-price">₹1,899</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/p-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Pants</div>
+                    <div class="product-name">Classic Straight-Leg Jeans - Light Wash</div>
+                    <div class="product-price">₹3,499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/p-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Pants</div>
+                    <div class="product-name">Utility Cargo Pants - Charcoal</div>
+                    <div class="product-price">₹2,799</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/p-5.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Pants</div>
+                    <div class="product-name">Vintage Wash Corduroy Pants - Black</div>
+                    <div class="product-price">₹2,999</div>
+                </div>
+            </div>
+
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/pu-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Perfume</div>
+                    <div class="product-name">Red Vanilla Night Collection Fragrance</div>
+                    <div class="product-price">₹999</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/pu-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Perfume</div>
+                    <div class="product-name">Fashionably London Olfactive Fragrance</div>
+                    <div class="product-price">₹1,199</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/pu-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Perfume</div>
+                    <div class="product-name">Cocoa Sunset Fragrance</div>
+                    <div class="product-price">₹1,299</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/pu-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Perfume</div>
+                    <div class="product-name">Sand Desert At Sunset Intense Eau de Parfum</div>
+                    <div class="product-price">₹899</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/pu-5.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Perfume</div>
+                    <div class="product-name">Blue Zenith Eau de Parfum</div>
+                    <div class="product-price">₹1,499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/s-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shirt</div>
+                    <div class="product-name">Burgundy Relaxed Fit Button-Down</div>
+                    <div class="product-price">₹1,599</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/s-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shirt</div>
+                    <div class="product-name">Blue Striped Shirt with Safety Pin Detail</div>
+                    <div class="product-price">₹799</div>
+                </div>
+            </div>
+
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/s-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shirt</div>
+                    <div class="product-name">Dark Olive Casual Button-Down</div>
+                    <div class="product-price">₹3,499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/s-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shirt</div>
+                    <div class="product-name">Green Gingham Long-Sleeve Shirt</div>
+                    <div class="product-price">₹1,499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/s-5.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shirt</div>
+                    <div class="product-name">Off-White Textured Linen-Blend Shirt</div>
+                    <div class="product-price">₹1,899</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/sh-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Footwear</div>
+                    <div class="product-name">Retro Colorblock Chunky Sneakers</div>
+                    <div class="product-price">₹2,199</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/sh-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Footwear</div>
+                    <div class="product-name">Sand Suede Tassel Espadrille Loafers</div>
+                    <div class="product-price">₹1,299</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/sh-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Footwear</div>
+                    <div class="product-name">Black Contrast-Stitch Platform Sneakers</div>
+                    <div class="product-price">₹1,699</div>
+                </div>
+            </div>
+
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/sh-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Footwear</div>
+                    <div class="product-name">Grey Monochrome Chunky Runner Sneakers</div>
+                    <div class="product-price">₹999</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/sh-6.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Footwear</div>
+                    <div class="product-name">Classic Brown Leather Chelsea Boots</div>
+                    <div class="product-price">₹1,299</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/t-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">T-Shirt</div>
+                    <div class="product-name">Vintage Wash Pocket Tee - Charcoal</div>
+                    <div class="product-price">₹2,499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/t-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">T-Shirt</div>
+                    <div class="product-name">Essential Cotton Crewneck Tee - White</div>
+                    <div class="product-price">₹3,199</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/t-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">T-Shirt</div>
+                    <div class="product-name">Minimalist Knit Polo Shirt - Cream</div>
+                    <div class="product-price">₹4,299</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/t-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">T-Shirt</div>
+                    <div class="product-name">Essential Cotton Crewneck Tee - Dark Grey</div>
+                    <div class="product-price">₹899</div>
+                </div>
+            </div>
+
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/t-5.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">T-Shirt</div>
+                    <div class="product-name">Textured Short-Sleeve Henley - Off-White</div>
+                    <div class="product-price">₹499</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/tt-1.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shorts</div>
+                    <div class="product-name">Lightweight Active Running Shorts - Light Grey</div>
+                    <div class="product-price">₹699</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/tt-2.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shorts</div>
+                    <div class="product-name">Performance Training Shorts - Black</div>
+                    <div class="product-price">₹899</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/tt-3.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shorts</div>
+                    <div class="product-name">Textured Drawstring Lounge Shorts - Navy</div>
+                    <div class="product-price">₹1,299</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/tt-4.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shorts</div>
+                    <div class="product-name">Abstract Camo Print Swim Trunks</div>
+                    <div class="product-price">₹1,999</div>
+                </div>
+            </div>
+            <div class="container-card">
+                <div class="container-card-img"><img src="./images/tt-5.jpg" alt=""></div>
+                <div class="product">
+                    <div class="product-category">Shorts</div>
+                    <div class="product-name">Casual Linen-Blend Drawstring Shorts - Black</div>
+                    <div class="product-price">₹599</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+        <div class="footer-container">
+            <div class="footer-box-1">
+                <h2 class="headingText">N<span>o</span>stra</h2>
+                <p>The Standard chunk of Lorem ipsum used since the 1500s is reprodused below for those interest</p>
+                <div class="footer-icon-container">
+                    <a href="#" class="footer-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                        </svg>
+                    </a>
+                    <a href="#" class="footer-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path
+                                d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="footer-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <p class="subtitle">@ 2026 Nostra.com</p>
+    </section>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
